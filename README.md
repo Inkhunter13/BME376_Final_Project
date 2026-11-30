@@ -1,5 +1,5 @@
 # BME376_Final_Project
-##Instructions:
+Instructions:
 ---
 Project Teaming
 Review your team membership (Leo Edgin and Larissa Limesand)
